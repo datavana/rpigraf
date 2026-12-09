@@ -400,6 +400,7 @@ api_table <- function(endpoint, params=c(), db = NA, maxpages=1, compact = FALSE
     }
   }
 
+  data <- dplyr::distinct(data)
 
   if (compact && nrow(data) > 0) {
 
